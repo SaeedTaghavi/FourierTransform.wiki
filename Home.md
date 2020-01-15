@@ -6,4 +6,4 @@ First, using Sin function and also Random numbers we produced a noisy signal, th
 
 There you can easily find two strong peaks regarding to the frequencies of the signal, plus many weak frequencies regarding to the noise.
 
-![](https://github.com/SaeedTaghavi/FourierTransform/blob/master/FourierTransform/frequencies.png)
+![frequencies](https://github.com/SaeedTaghavi/FourierTransform/blob/master/FourierTransform/frequencies.png)
